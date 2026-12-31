@@ -8,7 +8,7 @@
 
 Web app che geolocalizza su un globo 3D interattivo i video di viaggio di [Human Safari](https://www.youtube.com/c/HumanSafariChannel) (Nicolò Balini).
 
-**[Demo live](https://TUONOME.github.io/globo-safari/)**
+**[Demo live](https://RiccardoPiacentini.github.io/globo-safari/)**
 
 > Progetto fan non ufficiale, non affiliato né approvato da Nicolò Balini. Video, titoli e anteprime appartengono ai rispettivi proprietari.
 
